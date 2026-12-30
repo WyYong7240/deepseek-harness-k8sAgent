@@ -42,7 +42,7 @@ pnpm dsh web
 
 ### KubernetesAgent in DSH Web
 
-The Kubernetes mode gives operators a work-order sidebar and uses the DSH Agent for diagnosis, remediation proposals, and follow-up. The Windows launcher starts DSH Web, the KubernetesAgent control plane, background workers, and SSH forwarding to the configured test cluster. [Setup, launch, and troubleshooting](integrations/kubernetes-agent/)
+The Kubernetes mode gives operators a work-order sidebar and uses the DSH Agent for diagnosis, remediation proposals, and follow-up. The Windows launcher starts DSH Web, the KubernetesAgent control plane, background workers, and SSH forwarding to the configured test cluster. [Setup, launch, and troubleshooting](integrations/kubernetes-agent/README.md)
 
 ## Community and support
 

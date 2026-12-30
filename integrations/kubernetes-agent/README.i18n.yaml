@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write integrations/kubernetes-agent/README.md
+/kubernetesagent-console:
+  en: 86b25c5679ad613d
+  zh: a9a90d4aca5eb07e
+/kubernetesagent-console/launch-against-cluster-226:
+  en: 3c78b824c7bfd675
+  zh: 0f31aab9c00fba19
+/kubernetesagent-console/run-dsh-web-separately:
+  en: 017aa6ca7a93b6a4
+  zh: c595b9cd534d73c4
+/kubernetesagent-console/connect-work-order-analysis:
+  en: 659ff3b3577821c0
+  zh: bcf987bc95cd6a9c
+/kubernetesagent-console/migrate-existing-work-orders:
+  en: 796ef505da67c468
+  zh: 35e65d4452ffb823
