@@ -40,6 +40,10 @@ pnpm dsh web
 
 `pnpm run build` prepares the repository artifacts. `pnpm dsh web` uses those built artifacts without rebuilding.
 
+### KubernetesAgent in DSH Web
+
+The Kubernetes mode gives operators a work-order sidebar and uses the DSH Agent for diagnosis, remediation proposals, and follow-up. The Windows launcher starts DSH Web, the KubernetesAgent control plane, background workers, and SSH forwarding to the configured test cluster. [Setup, launch, and troubleshooting](integrations/kubernetes-agent/)
+
 ## Community and support
 
 - Submit feedback or bug reports through [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions).

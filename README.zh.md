@@ -44,6 +44,12 @@ pnpm dsh web
 
 `pnpm run build` 会准备仓库产物。`pnpm dsh web` 会直接使用这些已构建产物，不会重新构建。
 
+<a id="kubernetesagent-in-dsh-web"></a>
+
+### 在 DSH Web 中使用 KubernetesAgent
+
+「Kubernetes 自愈」模式提供工单侧栏，由 DSH Agent 处理诊断、修复建议和追问。Windows 启动脚本会一起启动 DSH Web、KubernetesAgent 控制面、后台进程和测试集群的 SSH 转发。[配置、启动与排查](integrations/kubernetes-agent/)
+
 ## 社区与支持
 
 - 通过 [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions) 提交反馈或 bug 报告。

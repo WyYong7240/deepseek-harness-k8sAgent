@@ -76,6 +76,8 @@ declare module '@deepseek-ai/dsh-client-ui-slots/client' {
       hookContext: SidebarSectionHookContext
       inject: SidebarSectionInjected
     }
+    /** An active main panel can contribute its own navigation in the workspace region. */
+    'sidebar.panel.navigation': { kind: 'keyed'; scope: 'root'; owner: SidebarPanelNavigationOwnerProps }
     /**
      * The settings seat at the sidebar foot. Declared by this package's
      * 'sidebar' entry; ui-settings registers its trigger row + modal panel.
@@ -180,6 +182,11 @@ export interface SidebarSectionOwnerProps {
   expandSidebar: () => void
 }
 
+/** Panel navigation can dismiss the responsive drawer after a selection. */
+export interface SidebarPanelNavigationOwnerProps extends SidebarSectionOwnerProps {
+  closeDrawer: () => void
+}
+
 /** Sidebar viewport capability handed to the `sidebar.workspaces` occupant. */
 export interface SectionScroller {
   /**
@@ -274,6 +281,7 @@ export type SidebarRootComponentProps =
     | 'sidebar.toggle.badge'
     | 'sidebar.panellist.actions'
     | 'sidebar.workspaces'
+    | 'sidebar.panel.navigation'
     | 'sidebar.settings'
     | 'sidebar.footer.action'
     | 'sidebar.session.action'

@@ -1,0 +1,16 @@
+- insert:
+    - id: kubernetes-agent-console
+      name: ./native/index.js
+      config:
+        controlOrigin: http://127.0.0.1:38889/
+    - id: kubernetes-agent-analysis
+      name: ./analysis-plugin.js
+      config:
+        port: 38901
+        cwd: dist/cluster-226/control-plane
+        provider: deepseek-official
+        model: deepseek-v4-flash
+        simulated: false
+        inputLimit: 262144
+        queueLimit: 100
+        runTimeoutMs: 540000

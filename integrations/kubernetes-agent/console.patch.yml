@@ -1,0 +1,5 @@
+- insert:
+    - id: kubernetes-agent-console
+      name: ./native/index.js
+      config:
+        controlOrigin: http://127.0.0.1:38889/

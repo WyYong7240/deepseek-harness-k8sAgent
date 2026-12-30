@@ -1,0 +1,14 @@
+- insert:
+    - id: kubernetes-agent-fixture-model
+      name: ./fixture-model.mjs
+    - id: kubernetes-agent-analysis
+      name: ../analysis-plugin.js
+      config:
+        port: 38904
+        cwd: dist/cluster-226/control-plane
+        provider: k8s-smoke
+        model: fixture
+        simulated: false
+        inputLimit: 262144
+        queueLimit: 100
+        runTimeoutMs: 4000
